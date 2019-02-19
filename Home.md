@@ -28,7 +28,7 @@ Før du installerer depenencies, aktiver virtualenv med `. venv/bin/activate`
 
 Installere dependencies: `pip install -r requirements.txt`
 
-Migrere database: `python manage.py migrate`
+Sett opp en tom database: `python manage.py migrate`
 
 Lage django superbruker: `python manage.py createsuperuser` (interaktiv meny etter denne kommandoen er kjørt)
 
