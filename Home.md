@@ -20,5 +20,9 @@ Vi har følgende custom classes i tillegg:
 | hs-green | Gir hackerspace-grønn farge som background-color. |
 | hs-green-text | Gir hackerspace-grønn farge som color. (Til bruk for tekst etc.) |
 | hs-gray | Gir hackerspace-grå farge som background-color.  |
-| hs-gray-text | Gir hackerspace-grå farge som background-color.  |
+| hs-gray-text | Gir hackerspace-grå farge som color. (Til bruk for tekst etc.) |
+| hs-yellow | Gir hackerspace-gul farge som background-color.  |
+| hs-yellow-text | Gir hackerspace-gul farge som color. (Til bruk for tekst etc.) |
+| hs-red | Gir hackerspace-rød farge som background-color.  |
+| hs-red-text | Gir hackerspace-rød farge som color. (Til bruk for tekst etc.) |
 
